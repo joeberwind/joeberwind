@@ -13,6 +13,9 @@ This past year I designed and built a Snowflake and dbt platform for a Medicare 
 
 ## Public work
 
+**[RegDesk.org](https://github.com/joeberwind/regdesk.org)**
+Drafts compliance documents for brokerage and advisory firms with an AI model that runs on one Mac, so client files stay put. It checks every statement against its sources and marks the ones nothing supports. The README shows the test results, including where it's still weak. Python, LangChain, Chroma and Mistral 7B.
+
 **[Tree canopy change in West Orange, NJ](https://github.com/joeberwind/tree-canopy-geospatial)**
 How much tree cover the township lost between 2015 and 2022, and where. I did it as a volunteer for the West Orange Environmental Commission, and the study is cited in the township's 2024 tree ordinance. Python, GDAL and QGIS.
 
